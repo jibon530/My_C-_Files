@@ -24,6 +24,7 @@ vector<vector<int>> ThreeSum(vector<int>& v,int n)
 }
 signed main()
 {
+    //Example = -1 0 1 2 -1 -4
     cout << "Enter the Array Size = ";
     int n; cin >> n;
     vector<int> v(n);
