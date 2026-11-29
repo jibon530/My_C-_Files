@@ -19,7 +19,7 @@ int count(vector<int>& v, int tar)
 }
 signed main()
 {
-    //Try = 9 4 0 20 3 10 5  Ans = 3
+    //Try = 9 4 0 20 3 10 5 Traget = 33 Ans = 3
     cout << "Enter array size = ";
     int n; cin >> n;
     vector<int>v(n);
